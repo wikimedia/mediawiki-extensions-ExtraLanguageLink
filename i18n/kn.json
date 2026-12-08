@@ -1,9 +1,11 @@
 {
 	"@metadata": {
 		"authors": [
-			"Nayvik"
+			"Nayvik",
+			"Srf123"
 		]
 	},
+	"extralanguagelink-param-lang": "ಭಾಷೆ",
 	"extralanguagelink-param-style": "ಶೈಲಿ",
 	"extralanguagelink-param-title": "ಶೀರ್ಷಿಕೆ"
 }
