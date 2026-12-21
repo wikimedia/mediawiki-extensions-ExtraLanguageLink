@@ -1,0 +1,15 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"extralanguagelink-desc": "\"ٻئیاں زباناں وچ\" سائیڈبار حصے وچ وادھو زبان لنک شامل کرو",
+	"extralanguagelink-param-class": "جماعت",
+	"extralanguagelink-param-hreflang": "حوالہ زبان",
+	"extralanguagelink-param-lang": "زبان",
+	"extralanguagelink-param-style": "انداز",
+	"extralanguagelink-param-title": "عنوان",
+	"extralanguagelink-badinterwiki": "انٹرویکی اڳاڑ \"$1:\" اجازت آلے انٹرویکی اڳاڑاں دی فہرست وچ کائنی۔",
+	"extralanguagelink-badtitle": "صفحے دا عنوان \"$1\" پڑھیا کائنی ونڄ سڳیا۔"
+}
